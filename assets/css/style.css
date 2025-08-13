@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;  
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 24%;
+  background-color: #fff;
+  padding-top: 24px;
+  overflow-y: auto;
+  border-right: 1px solid #ddd;  
+}
+
+.foto-perfil {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 3.2em;  
+  padding-bottom: 2em;
+  padding-left: 2em;
+  border-bottom: 1px solid #BEC1BB;
+}
+
+.foto-perfil img { 
+  width: 44px;
+  border-radius: 44px ;
+} 
+
+.nombre-usuario {  
+  padding: 0 0 2px 0;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 1em;
+}
+.status {
+  font-size: 0.8em;
+  color:#828485;
+  font-family: "Open Sans", sans-serif;
+}
+.favicon {
+  display: flex;
+  padding-left: 44%;
+  font-size: 24px;  
+  gap:16px;
+}
+
+.boton {
+  display: flex;
+  justify-content: center;
+}
+
+.new-chat {
+  display: block;
+  width: 40%;  
+  padding: 16px 20px 16px 20px;
+  background-color: #A491D2;
+  border: none;
+  color: #fff;
+  font-weight: bold;  
+  cursor: pointer;  
+  margin-bottom: 50px;  
+}
+
+.contact-list {
+  list-style: none;
+}
+
+.contact-list li {
+  margin-bottom: 1em;
+}
+
+.contact-list li strong {
+  display: block;
+}
+
+  /* Area de Usuarios */
+
+.profiles {
+  display: flex;
+  align-items: center; 
+  gap: 10px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-top: 1px solid #BEC1BB;  
+  padding-left: 2em;  
+} 
+
+.texto {
+  padding-top: 10px;
+  padding-left: 6px;  
+}
+
+.nombre {
+  display: flex;
+  flex-direction: column;
+  align-items: left;    
+  padding: 0 0 2px 0; 
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.status1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  font-family: "Open Sans", sans-serif; 
+  font-weight: 500;
+}
+
+img[alt*="Foto-1"] { 
+  width: 44px;
+  border-radius: 44px;
+  padding-top: 20px;  
+}
+
+img[alt*="Foto-2"] { 
+  width: 44px;
+  border-radius: 44px;
+  padding-top: 4px;
+}
+img[alt*="Foto-3"] { 
+  width: 44px;
+  border-radius: 44px;
+  padding-top: 4px;
+}
+img[alt*="Foto-4"] { 
+  width: 44px;
+  border-radius: 44px;
+  padding-top: 4px;
+}  
+img[alt*="Foto-5"] { 
+  width: 44px;
+  border-radius: 44px;
+  padding-top: 4px;
+}  
+img[alt*="Foto-6"] { 
+  width: 44px;
+  border-radius: 44px;
+  padding-top: 4px;
+} 
+img[alt*="Foto-7"] { 
+  width: 44px;
+  border-radius: 44px;
+  padding-top: 4px;
+}  
+img[alt*="Foto-8"] { 
+  width: 44px;
+  border-radius: 44px;
+  padding-top: 4px;
+}  
+
+/* Imagen central */
+
+.main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2em;
+  background-color: #E8EBE4;
+}
+
+.center {
+  max-width: 600px;  
+}
+
+.hero-image {
+  width: 240px;
+  margin-bottom: 1em;
+  border-radius: 8px;
+}
+
+h1 {
+  margin-bottom: 0.5em;
+  color: #444;
+  font-size: 45px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+p {
+  color: #555;
+  font-size: 14px;
+  font-family: "Open Sans", sans-serif; 
+  font-weight: 600;
+}
